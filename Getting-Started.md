@@ -1,5 +1,6 @@
-## Welcome to paradise
+## Welcome to paradise   
 Setting up the backbone of your plugin, commands and permissions and whatnot, can be not fun and takes time away from the cooler features that you are developing! Well this ONE class utility will simplify that greatly!
+
 ---
 ### `1. Adding the class to your plugin`
 First you must add the CommandManager class file to your plugin. You can find the file [here](https://raw.githubusercontent.com/Machine-Maker/CommandManager/master/CommandManager.java) or in the Code section of this repository.
