@@ -7,4 +7,22 @@ First you must add the CommandManager class file to your plugin. You can find th
 
 Create a new class in your plugin named CommandManager and paste the code in.   
 NOTE: Don't forget to change the **package name** because that will be different for you!   
-![](https://cdn.discordapp.com/attachments/479699795431129088/606386297052987392/unknown.png)   
+```java 
+package me.machinemaker.commandmanager;
+```
+
+---
+### `2. Create a CommandManager instance`
+Somewhere in your code, probably in your `onEnable()` method, you need to create a CommandManager (CM) instance.
+```java
+CommandManager cm = new CommandManager(plugin)
+```
+*NOTE:* You must give the constructor the instance of your main plugin class. If this is in your onEnable() method, just use:
+```java
+new CommandManager(this)
+```
+
+---
+### `3. Add the classes with your commands`
+Now you have to tell CM where your commands are. You can do this by using the `addClass(CommandBase instance)`. All of your classes with commands that you want to be handled by CommandManager must extend CommandBase. You can find information about [creating those classes here](Creating Classes).
+
