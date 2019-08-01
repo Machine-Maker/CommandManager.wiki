@@ -1,0 +1,2 @@
+## Welcome to paradise
+Setting up the backbone of your plugin, commands and permissions and whatnot, can be not fun and takes time away from the cooler features that you are developing! Well this ONE class utility will simplify that greatly!
