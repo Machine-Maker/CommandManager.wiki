@@ -24,5 +24,5 @@ new CommandManager(this)
 
 ---
 ### `3. Add the classes with your commands`
-Now you have to tell CM where your commands are. You can do this by using the `addClass(CommandBase instance)`. All of your classes with commands that you want to be handled by CommandManager must extend CommandBase. You can find information about [creating those classes here](https://github.com/Machine-Maker/CommandManager/wiki/Creating-Classes).
+Now you have to tell CM where your commands are. You can do this by using the `addClass(CommandBase instance)`. All of your classes with commands that you want to be handled by CommandManager must extend CommandBase. You can find information about [creating those classes here](https://github.com/Machine-Maker/CommandManager/wiki/Creating-Command-Classes).
 
