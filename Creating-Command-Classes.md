@@ -1,4 +1,6 @@
-All commands that you want to be handled by CommandManager must be placed in classes that extend `CommandBase`.
+All commands that you want to be handled by CommandManager must be placed in classes that extend `CommandBase`.  
+
+**NOTE:** I recommend (if this applies to your IDE) turning on importing of subclasses otherwise your code will start to look strange. In Intellij, go to **Settings | Editor | Java | Imports** and turn on `Insert imports for inner classes`
 
 ---
 ### `1. Creating the class`
